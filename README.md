@@ -1,4 +1,4 @@
-# Cybersecurity Learning Lab
+## Cybersecurity Learning Lab
 
 This repository documents my cybersecurity learning, lab notes, and tool practice as I continue developing hands-on skills in defensive security and vulnerability assessment.
 
@@ -22,4 +22,4 @@ All testing, scanning, and analysis documented here is performed only in authori
 
 ## Notes
 
-This is an active learning repository. Content will be expanded as I continue building projects, documenting labs, and improving my security workflow.#
+This is an active learning repository. Content will be expanded as I continue building projects, documenting labs, and improving my security workflow.
